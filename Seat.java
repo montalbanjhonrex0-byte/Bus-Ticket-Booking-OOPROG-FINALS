@@ -27,7 +27,7 @@ public abstract class Seat implements Bookable {
         booked = true;
         return true;
     }
-
+ 
     public boolean cancel() {
         if (!booked) {
             return false;
