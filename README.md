@@ -9,7 +9,7 @@ Trip: **Cebu South Bus Terminal to Oslob**.
 | Jhon Rex P. Montalban (Student A) | Seat, RegularSeat, VipSeat, Trip, README, class diagram |
 | Ella Mae G. Bulaybulay (Student B) | Bookable, BookingApp |
 
-Course: IT-OOPROG21  |  Section: ________
+Course: IT-OOPROG21  |  Section: BSIT -2E
 
 ## Features
 - View the trip and see which seats are Open or Booked
