@@ -1,5 +1,5 @@
 public class Trip {
-
+ 
     private String route;
     private String date;
     private String time;
