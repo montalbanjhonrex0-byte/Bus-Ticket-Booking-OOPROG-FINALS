@@ -11,4 +11,4 @@ public class RegularSeat extends Seat {
     public String getSeatType() {
         return "Regular";
     }
-}
+} 
