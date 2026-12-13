@@ -42,7 +42,7 @@ public abstract class Seat implements Bookable {
             status = "Booked";
         } else {
             status = "Open";
-        }
+        } 
         System.out.println(String.format("%-4s %-8s PHP %8.2f %s",
                 seatNumber, getSeatType(), getPrice(), status));
     }
