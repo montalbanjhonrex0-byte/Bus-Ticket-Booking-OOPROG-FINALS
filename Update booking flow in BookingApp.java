@@ -5,7 +5,7 @@ public class BookingApp {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        // Load the sample trip once when the program starts
+         
         Trip trip = Trip.createSampleTrip();
 
         boolean running = true;
@@ -27,7 +27,7 @@ public class BookingApp {
         scanner.close();
     }
 
-    // Prints the main menu options
+     
     private static void printMenu() {
         System.out.println("===== BUS TICKET BOOKING =====");
         System.out.println("[1] View seats");
@@ -36,7 +36,7 @@ public class BookingApp {
         System.out.print("Choose: ");
     }
 
-    // Reads a line safely and returns 0, 1, 2, or -1 for invalid input
+ 
     private static int readMenuChoice(Scanner scanner) {
         String line = scanner.nextLine().trim();
         try {
@@ -46,7 +46,7 @@ public class BookingApp {
         }
     }
 
-    // Handles selecting seats, booking through Bookable, and printing the ticket
+ 
     private static void handleBooking(Scanner scanner, Trip trip) {
         Seat[] selectedSeats = new Seat[MAX_BOOKING_SEATS];
         int count = 0;
@@ -61,7 +61,7 @@ public class BookingApp {
                 continue;
             }
 
-            // Use the Bookable interface reference to book the seat
+             
             Bookable bookableSeat = seat;
             boolean bookedNow = bookableSeat.book();
             if (!bookedNow) {
@@ -84,13 +84,13 @@ public class BookingApp {
             }
         }
 
-        // Never print an empty ticket if no seats were booked
+  
         if (count > 0) {
             printTicketSummary(trip, selectedSeats, count);
         }
     }
 
-    // Prompts Y or N and repeats until a valid answer is entered
+ 
     private static String askAddAnother(Scanner scanner) {
         while (true) {
             System.out.print("Add another seat? (Y/N): ");
@@ -102,7 +102,7 @@ public class BookingApp {
         }
     }
 
-    // Prints the formatted ticket summary and total fare from Seat objects
+  
     private static void printTicketSummary(Trip trip, Seat[] selectedSeats, int count) {
         double total = 0.0;
 
